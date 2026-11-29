@@ -1,13 +1,28 @@
-# OpenMusicTagger
+<!-- header:start -->
+<h1 align="center">OpenMusicTagger</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/android.png" alt="OpenMusicTagger – Android" width="400">
-  <img src="docs/posters/windows.png" alt="OpenMusicTagger – Windows" width="400">
+  <a href="https://redzikowski.com/portfolio/musictagger"><img src="docs/readme/icon.png" alt="OpenMusicTagger" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/musictagger">redzikowski.com/portfolio/musictagger</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Wskazujesz folder z muzyką, a aplikacja uzupełnia tagi, okładki i teksty z czasami. Ty tylko akceptujesz zmiany.</strong><br>
+  <em>Point it at a music folder and it fills in tags, artwork and timed lyrics. You just approve the changes.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/musictagger"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/MusicTagger?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
+  <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-34A853">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="Biblioteka z oceną kompletności tagów" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="Edycja tagów utworu" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="OpenMusicTagger – Biblioteka (Android)" width="260">
+</p>
+<!-- header:end -->
 
 Aplikacja na **Windows** i **Androida** (Rust + Tauri 2), która skanuje folder z muzyką i automatycznie uzupełnia:
 
@@ -129,3 +144,14 @@ ui/               interfejs (HTML/CSS/JS, bez kroku budowania)
 **Pomysł i wykonanie: Adam Rędzikowski · [redzikowski.com](https://redzikowski.com)**
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="OpenMusicTagger – Android" width="400">
+  <img src="docs/posters/windows.png" alt="OpenMusicTagger – Windows" width="400">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/musictagger">redzikowski.com/portfolio/musictagger</a></p>
+<!-- posters:end -->
