@@ -35,7 +35,34 @@
         "cofanie zmian",
         "raport CSV"
       ],
-      "meta": "Android 8 lub nowszy"
+      "meta": "Android 8 lub nowszy",
+      "en": {
+        "file": "android-en.png",
+        "title": "Your music *in order*",
+        "lead": "Point it at a folder and the app fills in tags, covers and time-synced lyrics. Every change can be undone.",
+        "features": [
+          "audio fingerprint recognition",
+          "covers up to 1400 px",
+          "LRC lyrics in the file",
+          "undo changes",
+          "CSV report"
+        ],
+        "meta": "Android 8 or newer",
+        "shots": [
+          {
+            "caption": "Library"
+          },
+          {
+            "caption": "Albums"
+          },
+          {
+            "caption": "Tags"
+          },
+          {
+            "caption": "Cover"
+          }
+        ]
+      }
     },
     {
       "platform": "windows",
@@ -64,7 +91,35 @@
         "cofanie zmian",
         "raport CSV"
       ],
-      "meta": "Windows 10 i 11"
+      "meta": "Windows 10 i 11",
+      "en": {
+        "file": "windows-en.png",
+        "title": "Your music *in order*",
+        "lead": "Point it at a folder and the program shows what is missing and fills in tags, covers and time-synced lyrics. You just approve.",
+        "features": [
+          "audio fingerprint recognition",
+          "covers up to 1400 px",
+          "LRC lyrics in the file",
+          "editing many files",
+          "undo changes",
+          "CSV report"
+        ],
+        "meta": "Windows 10 and 11",
+        "shots": [
+          {
+            "caption": "Library and tag editor"
+          },
+          {
+            "caption": "Cover in the file"
+          },
+          {
+            "caption": "Gaps at a glance"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "tags · covers · lyrics"
+  }
 }
