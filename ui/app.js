@@ -1382,7 +1382,7 @@ function renderSettings(v) {
       ${row(t('shortcuts'), esc(t('shortcutsD')), '')}
       ${row(t('dataDir'), `<span class="mono selectable">${esc(S.info.dataDir || '')}</span>`, '')}
       ${row(t('feedback'), esc(t('feedbackD')), `<button class="btn tonal sm has-ic" id="feedback-btn">${icon('report')}${esc(t('feedback'))}</button>`)}
-      ${row(t('author'), 'Adam Rędzikowski · <a href="#" id="author-link">redzikowski.com</a> · <a href="#" id="author-mail">kontakt@redzikowski.com</a>', `<button class="btn tonal sm" id="coffee-btn">☕ ${esc(t('coffee'))}</button>`)}</div>
+      ${row(t('author'), 'Adam Rędzikowski · <a href="#" id="author-link">redzikowski.com</a> · <a href="#" id="author-mail">kontakt@redzikowski.com</a>', `<button class="btn tonal sm" id="coffee-btn">☕ ${esc(t('coffee'))}</button> <button class="btn tonal sm" id="paypal-btn">PayPal</button>`)}</div>
   </div></div>`;
   const persist = debounce(async () => {
     try { S.settings = await invoke('save_settings', { settings: S.settings }); } catch (e) { snack(errMsg(e), 'bad'); }
@@ -1412,6 +1412,7 @@ function renderSettings(v) {
   $('#author-link').onclick = (e) => { e.preventDefault(); opener()?.openUrl('https://redzikowski.com'); };
   $('#author-mail').onclick = (e) => { e.preventDefault(); opener()?.openUrl('mailto:kontakt@redzikowski.com'); };
   $('#coffee-btn').onclick = () => opener()?.openUrl('https://buycoffee.to/adamredzikowski');
+  $('#paypal-btn').onclick = () => opener()?.openUrl('https://paypal.me/AdamRedzikowski');
   $('#feedback-btn').onclick = () => openFeedback();
 }
 function applyTheme() {
